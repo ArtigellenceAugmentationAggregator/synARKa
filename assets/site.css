@@ -396,3 +396,24 @@ p { margin: 0; }
 .threepics figure { margin: 0; }
 .threepics img { display: block; width: 100%; height: auto; }
 @media (max-width: 760px) { .threepics { grid-template-columns: minmax(0, 1fr); } }
+
+/* Ask */
+.askpage h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); }
+.askbox { margin-top: 26px; max-width: 860px; }
+.askbox label { font-weight: 600; }
+.askrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; margin-top: 8px; border: 2px solid var(--ink); background: var(--paper); }
+.askrow textarea { width: 100%; min-height: 76px; padding: 14px 16px; border: 0; border-radius: 0; background: transparent; color: var(--ink); font: 400 20px/1.4 var(--serif); resize: vertical; }
+.askrow .btn { min-width: 104px; justify-content: center; text-align: center; }
+.askrow .btn[disabled] { opacity: .55; cursor: default; }
+.askpage .opts { margin-top: 14px; max-width: 860px; }
+.askpage .tiny { max-width: 860px; margin-top: 22px; }
+.ans-card { margin-top: 26px; max-width: 860px; border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 4px; background: var(--paper); }
+.ans-card .aq { padding: 16px 22px; font: italic 400 19px/1.4 var(--serif); overflow-wrap: anywhere; }
+.ans-card .aa { padding: 20px 22px; background: var(--land); border-top: 1px solid var(--ink); font: 400 21px/1.45 var(--serif); white-space: pre-line; overflow-wrap: anywhere; }
+.ans-card .af { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; padding: 14px 22px; border-top: 1px solid var(--ink); }
+.ans-card .af p { margin: 0; }
+.ans-card .wait::after { content: ""; display: inline-block; width: 3ch; margin-left: 2px; background: none; animation: askdots 1.2s steps(4, end) infinite; overflow: hidden; vertical-align: bottom; }
+@keyframes askdots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
+@media (prefers-reduced-motion: reduce) { .ans-card .wait::after { content: "..."; animation: none; } }
+@media (max-width: 560px) { .askrow { grid-template-columns: minmax(0, 1fr); } .askrow .btn { width: 100%; } }
+.askpage .opts[hidden] { display: none; }

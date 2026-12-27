@@ -8,6 +8,7 @@
 
 ## Pages
 - https://synarka.pro/start.html : new here, write a first question
+- https://synarka.pro/ask.html : ask about synARKa, answered by an AI from our own pages
 - https://synarka.pro/services.html : services and prices
 - https://synarka.pro/mining.html : mining and commodities
 - https://synarka.pro/cargo.html : cargo and sea lanes
