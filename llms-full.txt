@@ -20,6 +20,7 @@
 - https://synarka.pro/samples/synarka-insight-sample.pdf : Insight sample, the answer on page one and four pages of proof
 - https://synarka.pro/samples/synarka-audit-sample.pdf : Audit sample of Mt Weld, WA, six pages
 - https://synarka.pro/samples/synarka-intelligence-sample.pdf : monthly Intelligence report sample, four pages (service not open yet)
+- https://synarka.pro/samples/synarka-cargo-insight-sample.pdf : Cargo Insight sample, London to Melbourne by Suez or the Cape
 
 ## Limits
 Insight, never prediction. General research and information, not financial, legal or customs advice. Not an AFS licensee. Satellites show the surface; they do not assay ore. synARKa owns no satellites.
