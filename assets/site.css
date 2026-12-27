@@ -383,3 +383,11 @@ p { margin: 0; }
   .top { width: 100%; gap: 0 26px; }
   .top .btn { position: absolute; right: var(--pad); top: 9px; }
 }
+
+/* Sample beside its picture */
+.sample-row { margin-top: 30px; display: grid; grid-template-columns: minmax(0, 860px) minmax(0, 1fr); gap: 34px; align-items: stretch; }
+.sample-row .cert { margin-top: 0; }
+.s-pic { margin: 0; display: flex; flex-direction: column; }
+.s-pic img { width: 100%; flex: 1; min-height: 0; height: 0; object-fit: cover; object-position: 52% 50%; border: 1px solid var(--ink); }
+.s-pic figcaption { margin-top: 8px; font-size: 13.5px; line-height: 1.4; color: var(--grey); }
+@media (max-width: 1080px) { .sample-row { grid-template-columns: minmax(0, 1fr); } .s-pic img { height: auto; flex: none; aspect-ratio: 4 / 3; object-position: 50% 62%; } }
