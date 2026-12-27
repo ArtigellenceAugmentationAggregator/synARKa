@@ -1,52 +1,23 @@
 # synARKa Intelligence
-> The Indo-Pacific Sovereign Sense Engine. Multi-engine consensus intelligence across critical minerals, rare earths, geopolitics, defence, agriculture, logistics, infrastructure, national resources and markets — 72 hours before it becomes the headline. Sydney, Australia. Operating entity Artigellence Augmentation Aggregator, ABN 83 988 690 362, active since 2003.
+> One hard question, one straight answer, sources attached. For mining, commodities, cargo, regional and importing businesses in Australia, with an Indo-Pacific focus. Run by Raj Singh in Sydney.
 
-## What synARKa is
-- Calibrated, timestamped, falsifiable insights — "insight", never "prediction" (ACMA compliance, Australia)
-- Three engines: Satellite (brokered SAR/LWIR tasking, NDA-tier providers) · Consensus-Simulation · Intelligence (multi-engine consensus across 8 reasoning engines)
-- Four stages: SENSE → SIMULATE → VERIFY → DELIVER
-- Public resolved ledger with misses reported in full: 5 of 6 May-2026 insights resolved correct
-- Phase 2 (in active build, NOT live today): automated SHA-256 hashing, OpenTimestamps anchoring, Brier scoring, psychometric agent swarms
+## Services (Australian dollars, excluding GST)
+- Insight: one question answered on one page. First one free, then A$500.
+- Audit: one site, route or supplier checked from satellite archives and public records. A$3,500 to A$7,500, fixed before work starts.
+- Intelligence: a monthly change report and alerts. From A$1,490 a month. Not open yet, registering interest.
 
-## The receipts (May 2026, resolved 15 + 31 May)
-- ASX Rare-Earths Offtake Call — 65% published conviction — "One ASX RE miner announces a US-aligned offtake by 31 May." Arafura × Traxys signed 13 May. Resolved correct.
-- The Gold Price Floor — 88% conviction, highest on ledger — "XAU holds above US$3,200 through 31 May." Gold ran to ~US$4,485. Resolved correct.
-- Materials over Financials — 62% conviction — "XMJ outperforms XFJ through 31 May." Materials +10.51%, best ASX sector. Resolved correct.
-- Hormuz → AUD Cascade — 25% conviction, lowest on ledger, published anyway — falsification trigger fired exactly as written. Published miss, reported in full.
-- A ledger that hides its misses is not a ledger. Full record: https://insights.synarka.pro
+## Pages
+- https://synarka.pro/start.html : new here, write a first question
+- https://synarka.pro/services.html : services and prices
+- https://synarka.pro/mining.html : mining and commodities
+- https://synarka.pro/cargo.html : cargo and sea lanes
+- https://synarka.pro/regional.html : farms, stations, exporters, aquaculture
+- https://synarka.pro/importers.html : importers and manufacturers
+- https://synarka.pro/library.html : five free tools and official sources
+- https://synarka.pro/about.html : who runs it and how an answer is made
 
-## Domain surfaces
-Five self-explanatory domain tabs plus a live signal tab and the resolved ledger:
-Critical Minerals · Geopolitics / Government · Defence & Sovereignty · Agriculture · Infrastructure & Resources · LIVE · Insights Ledger
-
-## Entry ladder
-- First Insight — free, one corridor question, no card, direct from the founder
-- 72-Hour Brief — A$500, one corridor question
-- Site Baseline Audit — A$3,500–7,500 one-time, credits toward SiteWatch
-- SiteWatch — from A$1,490/mo per site, continuous monitoring on an audited asset
-- Sovereign Retainer — eight protocols from Free to Consultancy
-
-## Eight standing protocols (AUD, month-to-month, no lock-in)
-- Free · Public — A$0/mo — public ledger, weekly digest
-- Watch · Test — A$99/mo — one domain, weekly brief
-- Operator — A$1,500/mo — all domains, 48hr alerts
-- Pro — A$5,000/mo — daily dispatches, founder direct line, 24hr SLA
-- Enterprise — A$15K+/mo — sovereign cadence, multi-corridor, NDA, 12hr SLA
-- Tailored · Sovereign — POA — bespoke architecture, 30-min discovery call required
-- Audit · One-time — A$5K–15K +GST — diagnostic baseline on a named site or corridor
-- Consultancy · Bespoke — A$3,000–25,000/project — M&A risk, tender intelligence, advisory
-
-## Key pages
-- https://synarka.pro — main engine
-- https://synarka.pro/minerals.html — Rare Earths & Critical Minerals: the wedge page (export controls, offtakes, chokepoints, ASX exposure)
-- https://synarka.pro/synARKa-brief.pdf — 10-page Services & Solutions brief
-- https://synarka.pro/synarka-voice-brief.mp3 — 90-second founder voice brief
-- https://insights.synarka.pro — the resolved insights ledger (proof object)
-- https://synarka.pro/llms-full.txt — expanded machine-readable profile
+## Limits
+Insight, never prediction. General research and information, not financial, legal or customs advice. Not an AFS licensee. Satellites show the surface; they do not assay ore. synARKa owns no satellites.
 
 ## Contact
-- raj@synarka.pro · +61 469 313 323 · https://cal.com/raj-aaa/synarka (15-min corridor call, Mon–Fri 1–3 PM AEST)
-- Telegram: t.me/synARKaIntelligence · LinkedIn: linkedin.com/in/synarka-intelligence · X: @synarka
-
-## Honesty discipline
-Research & educational content only. Not financial, legal or investment advice. synARKa Intelligence is not an AFS licensee. A ledger that hides its misses is not a ledger.
+raj@synarka.pro, WhatsApp or text +61 469 313 323. Artigellence Augmentation Aggregator, ABN 83 988 690 362, Sydney.

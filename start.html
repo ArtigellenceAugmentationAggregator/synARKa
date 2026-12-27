@@ -1,215 +1,122 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>synARKa in 90 seconds — Seventy-two hours before the world reacts</title>
-<meta name="description" content="The Indo-Pacific Sovereign Sense Engine, in one scroll. First insight free. A$500 one corridor question. Month-to-month, no lock-in.">
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start here: synARKa Intelligence</title>
+<meta name="description" content="New to synARKa? Write your first question in a minute. The first answer is free, on one page, with sources.">
 <link rel="canonical" href="https://synarka.pro/start.html">
-<meta property="og:title" content="synARKa in 90 seconds">
-<meta property="og:description" content="Satellite + eight-engine AI consensus + 25 years of corridor knowledge — one decision-ready brief. First insight free.">
-<meta property="og:image" content="https://synarka.pro/og-image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="synARKa Intelligence">
+<meta property="og:title" content="Start here: synARKa Intelligence">
+<meta property="og:description" content="New to synARKa? Write your first question in a minute. The first answer is free, on one page, with sources.">
 <meta property="og:url" content="https://synarka.pro/start.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,700&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--canvas:#0E0C08;--surface-1:#14110B;--surface-2:#1C180F;--border:#2C2618;--border-strong:#4A3F26;
---text:#ECE6D8;--text-2:#9E957F;--text-3:#6B6453;--amber:#C9A227;--gold:#E6C254;--down:#C44A30;
---font-ui:'IBM Plex Sans',-apple-system,sans-serif;--font-mono:'IBM Plex Mono',Consolas,monospace;--font-serif:'Fraunces',Georgia,serif}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--canvas);color:var(--text);font-family:var(--font-ui);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:var(--amber)}
+<meta property="og:image" content="https://synarka.pro/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/libre-caslon-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top">
 
-/* ── aurora drift + star field (wow pass) ── */
-.sky{position:fixed;inset:0;z-index:-2;background:
- radial-gradient(1100px 600px at 15% -10%, rgba(201,162,39,0.10), transparent 60%),
- radial-gradient(900px 500px at 95% 25%, rgba(230,194,84,0.06), transparent 55%),
- var(--canvas);animation:drift 26s ease-in-out infinite alternate}
-@keyframes drift{to{background-position:60px 40px, -40px 20px, 0 0}}
-.stars{position:fixed;inset:0;z-index:-1;pointer-events:none}
-.stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:var(--gold);opacity:.25;animation:tw 4s ease-in-out infinite}
-@keyframes tw{50%{opacity:.7;transform:scale(1.4)}}
-
-.wrap{max-width:760px;margin:0 auto;padding:0 24px}
-.topbar{padding:18px 0;border-bottom:1px solid var(--border);background:rgba(14,12,8,.7);backdrop-filter:blur(6px);position:sticky;top:0;z-index:5}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;max-width:980px}
-.brand{font-family:var(--font-serif);font-size:19px;font-weight:700;color:var(--text);text-decoration:none}
-.brand span{color:var(--amber)}
-.topnav{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;display:flex;gap:18px}
-.topnav a{color:var(--text-2);text-decoration:none}.topnav a:hover{color:var(--amber)}
-@media(max-width:640px){.topnav{display:none}}
-
-/* ── hero ── */
-.hero{padding:88px 0 40px;text-align:center}
-.eyebrow{font-family:var(--font-mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-bottom:18px}
-h1{font-family:var(--font-serif);font-size:clamp(34px,6.4vw,58px);line-height:1.08;font-weight:700;max-width:700px;margin:0 auto 18px}
-h1 .sh{background:linear-gradient(100deg,var(--gold) 20%,#fff3cf 40%,var(--gold) 60%);background-size:200% auto;
- -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 5.5s linear infinite;font-style:italic}
-@keyframes shimmer{to{background-position:200% center}}
-.hero-sub{font-size:16px;color:var(--text-2);max-width:600px;margin:0 auto 8px}
-.hero-sub strong{color:var(--text)}
-.hero-hon{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;color:var(--text-3);margin-bottom:36px}
-
-/* ── truth cards ── */
-.truths{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0 56px;text-align:left}
-.truth{border:1px solid var(--border);background:var(--surface-1);border-radius:3px;padding:20px;opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.truth.in{opacity:1;transform:none}
-.truth .tl{font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;color:var(--amber);margin-bottom:10px}
-.truth p{font-size:13.5px;color:var(--text-2)}
-.truth p strong{color:var(--text)}
-
-/* ── breathing offer card ── */
-.offer{position:relative;border-radius:4px;padding:2px;margin:0 auto 14px;max-width:620px;
- background:linear-gradient(120deg,var(--border-strong),var(--amber),var(--border-strong),var(--gold),var(--border-strong));
- background-size:300% 300%;animation:trace 9s linear infinite}
-@keyframes trace{to{background-position:300% 0}}
-.offer-in{background:var(--surface-2);border-radius:3px;padding:34px 30px;text-align:center;animation:breathe 6s ease-in-out infinite}
-@keyframes breathe{50%{transform:scale(1.008)}}
-.offer h2{font-family:var(--font-serif);font-size:clamp(22px,3.6vw,30px);margin-bottom:10px}
-.offer h2 em{color:var(--gold);font-style:italic}
-.offer p{font-size:14px;color:var(--text-2);max-width:480px;margin:0 auto 20px}
-.price-line{font-family:var(--font-mono);font-size:12px;color:var(--text-2);margin-bottom:22px;line-height:1.9}
-.price-line strong{color:var(--gold);font-size:14px}
-.cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
-.btn-p{position:relative;overflow:hidden;background:var(--amber);color:#0E0C08;padding:14px 26px;font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;border-radius:2px;font-weight:600}
-.btn-p::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
-@keyframes shine{12%{left:130%}100%{left:130%}}
-.btn-s{border:1px solid var(--border-strong);color:var(--text);padding:14px 26px;font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;border-radius:2px}
-.guarantee{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;color:var(--text-3);text-align:center;margin:0 0 60px}
-
-/* ── steps ── */
-.sect{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
-.sect.in{opacity:1;transform:none}
-.shead{font-family:var(--font-mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);text-align:center;margin:0 0 22px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:60px}
-.step{border:1px solid var(--border);background:var(--surface-1);border-radius:3px;padding:20px;text-align:center}
-.step .sn{font-family:var(--font-serif);font-size:26px;color:var(--gold);margin-bottom:8px;font-style:italic}
-.step p{font-size:13px;color:var(--text-2)}
-.step p strong{color:var(--text)}
-
-/* ── engine pills ── */
-.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:60px}
-.pill{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;color:var(--text-2);border:1px solid var(--border);border-radius:14px;padding:5px 13px}
-.pill.hot{color:var(--amber);border-color:var(--border-strong)}
-
-/* ── proof count-up ── */
-.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:16px;text-align:center}
-.pf{border:1px solid var(--border);background:var(--surface-1);border-radius:3px;padding:20px 12px}
-.pf .pn{font-family:var(--font-serif);font-size:clamp(24px,3.4vw,32px);color:var(--gold);font-weight:700}
-.pf .pl{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;color:var(--text-3);margin-top:6px;line-height:1.5}
-.proof-note{font-family:var(--font-mono);font-size:10.5px;color:var(--text-3);text-align:center;letter-spacing:.06em;margin-bottom:60px}
-.proof-note a{color:var(--amber)}
-
-/* ── deep links ── */
-.deep{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:70px}
-.dl{border:1px solid var(--border);background:var(--surface-1);border-radius:3px;padding:16px 18px;text-decoration:none;transition:border-color .2s}
-.dl:hover{border-color:var(--amber)}
-.dl .dn{font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;color:var(--text-3);margin-bottom:5px}
-.dl .dv{font-size:13.5px;color:var(--text);font-weight:600}
-
-footer{border-top:1px solid var(--border);padding:26px 0 40px}
-footer .wrap{font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;color:var(--text-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;max-width:980px}
-
-@media (prefers-reduced-motion: reduce){
- *,*::before,*::after{animation:none !important;transition:none !important}
- .truth,.sect{opacity:1;transform:none}
-}
-</style>
-</head><body>
-<div class="sky"></div><div class="stars" id="stars"></div>
-
-<div class="topbar"><div class="wrap">
-  <a class="brand" href="index.html">syn<span>ARKa</span></a>
-  <nav class="topnav"><a href="domains.html">Five domains</a><a href="agent.html">Ask the desk</a><a href="synARKa-brief.pdf" target="_blank" rel="noopener">The brief (PDF)</a><a href="index.html">Full platform</a></nav>
+<div class="strip"><div class="wrap">
+<a href="https://wa.me/61469313323">WhatsApp or text Raj: <b>0469 313 323</b></a>
+<a class="hide-ph" href="mailto:raj@synarka.pro">raj@synarka.pro</a>
 </div></div>
 
-<div class="wrap">
-  <section class="hero">
-    <div class="eyebrow">&#9654; SYNARKA IN 90 SECONDS</div>
-    <h1>Seventy-two hours <span class="sh">before the world reacts.</span></h1>
-    <p class="hero-sub"><strong>Satellite + eight-engine AI consensus + twenty-five years of corridor knowledge</strong> — fused into one sourced, decision-ready brief for the Indo-Pacific's critical-minerals decade.</p>
-    <div class="hero-hon">INSIGHT, NEVER PREDICTION &middot; MISSES PUBLISHED WITH HITS</div>
-  </section>
+<header class="head"><div class="wrap">
+<a class="logo" href="index.html" aria-label="synARKa home">
+<svg aria-hidden="true" viewBox="0 0 120 120"><line x1="60" y1="4" x2="60" y2="13" stroke="#000" stroke-width="6" stroke-linecap="round"/><polygon points="53,25 62.5,29 27,114 23,113"/><polygon points="67,25 57.5,29 93,114 97,113"/><path d="M38.5 80 Q60 69 81.5 80" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="21" r="9" fill="#C8102E" stroke="#000" stroke-width="4"/></svg>
+<span><i>syn</i>ARKa</span>
+</a>
+<nav class="top" aria-label="Main">
+<a href="about.html">About us</a>
+<a href="library.html">The Library</a>
+<a href="start.html" aria-current="page">Start here</a>
+<a class="btn" href="#talk">Ask</a>
+</nav>
+</div></header>
 
-  <section class="truths">
-    <div class="truth"><div class="tl">TRUTH 01</div><p><strong>Too much data. Not enough decision.</strong> Buyers drown in feeds, dashboards and satellite pixels — and still lack a delivered answer. The synthesis gap is the universal pain.</p></div>
-    <div class="truth"><div class="tl">TRUTH 02</div><p><strong>The components are commoditised.</strong> The orchestration that fuses them — and the Indo-Pacific critical-minerals domain it runs on — is the defensible space. That is the moat.</p></div>
-    <div class="truth"><div class="tl">TRUTH 03</div><p><strong>A track record, not a pitch.</strong> Every insight timestamped, calibrated, resolution-dated on a public ledger — misses published at equal weight to hits.</p></div>
-  </section>
+<nav class="tabs" aria-label="Sections"><div class="wrap">
+<a href="services.html">Services</a>
+<a class="t-red" href="mining.html">Mining and Commodities</a>
+<a class="t-blue" href="cargo.html">Cargo</a>
+<a class="t-green" href="regional.html">Regional</a>
+<a class="t-yellow" href="importers.html">Importers and Makers</a>
+</div></nav>
 
-  <div class="offer sect"><div class="offer-in">
-    <h2>Your first Insight is <em>free.</em></h2>
-    <p>Name your sharpest exposure — a rare-earth offtake risk, a shipping route, a tailings wall, a policy shift about to land. One synthesised, decision-ready answer, on us.</p>
-    <div class="price-line">Then: <strong>A$500</strong> one corridor question &middot; Site Baseline Audit <strong>A$3,500&ndash;7,500</strong> &middot; SiteWatch from <strong>A$1,490/mo</strong> &middot; tiers to <strong>A$15K+/mo</strong></div>
-    <div class="cta-row">
-      <a class="btn-p" href="mailto:raj@synarka.pro?subject=Free%20first%20Insight">Claim your free Insight</a>
-      <a class="btn-s" href="https://cal.com/raj-aaa/synarka" target="_blank" rel="noopener">Book 15 minutes</a>
-    </div>
-  </div></div>
-  <div class="guarantee">MONTH-TO-MONTH &middot; NO LOCK-IN &middot; FOUNDER-DIRECT, EVERY TIER &middot; IF YOU DON'T NEED US, WE'LL SAY SO</div>
+<main>
+<section class="pagehead pagehead--stars"><div class="wrap">
+<p class="sea" style="font-size:19px">New here? One minute.</p>
+<h1>Start here</h1>
+<p class="lede">You have a mine, a route, a farm or a supplier, and one thing about it worries you. Ask us. Raj Singh reads the rules, the ships and the satellite pictures, then answers on one page. The first one is free.</p>
+<div class="jump"><a class="btn" href="#ask">Write my question</a><a class="btn btn--paper" href="#back">See what comes back</a></div>
+<p class="bgnote">Behind this band: the real southern sky. Follow the long arm of the Cross and you find south.</p>
+</div></section>
 
-  <section class="sect">
-    <div class="shead">HOW IT WORKS &middot; THREE STEPS</div>
-    <div class="steps">
-      <div class="step"><div class="sn">i</div><p><strong>Send one corridor question.</strong> Three lines is enough — email, WhatsApp, or 15 minutes on a call.</p></div>
-      <div class="step"><div class="sn">ii</div><p><strong>The engine runs.</strong> Eight AI engines in consensus, dissent preserved, verified against primary sources.</p></div>
-      <div class="step"><div class="sn">iii</div><p><strong>Decision-ready brief, inside 72 hours.</strong> Timestamped, calibrated, sourced — before the headline, not after it.</p></div>
-    </div>
-  </section>
-
-  <section class="sect">
-    <div class="shead">THE EIGHT ENGINES &middot; CONSENSUS, NOT ONE OPINION</div>
-    <div class="pills">
-      <span class="pill hot">ChatGPT</span><span class="pill hot">Gemini</span><span class="pill hot">Grok</span><span class="pill hot">Kimi</span>
-      <span class="pill hot">Qwen</span><span class="pill hot">Perplexity</span><span class="pill hot">Claude</span><span class="pill hot">NotebookLM</span>
-      <span class="pill">+ EO satellite layer &middot; brokered, never owned</span>
-    </div>
-  </section>
-
-  <section class="sect">
-    <div class="shead">PROOF, NOT PROMISES</div>
-    <div class="proof">
-      <div class="pf"><div class="pn" data-count="94" data-suffix="K+">0</div><div class="pl">VIEWS &middot; R/ENERGY ALL-TIME #1 ORGANIC &middot; ZERO AD SPEND</div></div>
-      <div class="pf"><div class="pn">5 / 6</div><div class="pl">INSIGHTS RESOLVED CORRECT &middot; MAY 2026 &middot; THE MISS PUBLISHED</div></div>
-      <div class="pf"><div class="pn" data-count="10.51" data-prefix="+" data-suffix="%" data-dec="2">0</div><div class="pl">ASX MATERIALS, MAY 2026 &mdash; THE SECTOR THE LEDGER CALLED</div></div>
-    </div>
-    <div class="proof-note">EVERY NUMBER SOURCED AND CHECKABLE &middot; <a href="https://insights.synarka.pro" target="_blank" rel="noopener">READ THE RESOLVED LEDGER &rarr;</a></div>
-  </section>
-
-  <section class="sect">
-    <div class="shead">GO DEEPER</div>
-    <div class="deep">
-      <a class="dl" href="domains.html"><div class="dn">FIVE DOMAINS</div><div class="dv">Minerals &middot; Govt &middot; Defence &middot; Agri &middot; Infra</div></a>
-      <a class="dl" href="agent.html"><div class="dn">ASK THE DESK</div><div class="dv">The synARKa concierge</div></a>
-      <a class="dl" href="synARKa-brief.pdf" target="_blank" rel="noopener"><div class="dn">THE 10-PAGE BRIEF</div><div class="dv">Everything, sourced (PDF)</div></a>
-      <a class="dl" href="index.html"><div class="dn">FULL PLATFORM</div><div class="dv">The live dashboard &rarr;</div></a>
-    </div>
-  </section>
+<section class="sec sec--water" id="ask"><div class="wrap">
+<h2>Write my question</h2>
+<p class="lede">Three taps, or type your own. You press send.</p>
+<div class="fit">
+<div>
+<h3>1. What do you do?</h3>
+<div class="opts" id="q-who"><button type="button" data-id="mine" aria-pressed="true">I mine or trade</button><button type="button" data-id="move" aria-pressed="false">I move cargo</button><button type="button" data-id="farm" aria-pressed="false">I farm or export food</button><button type="button" data-id="make" aria-pressed="false">I import or make things</button></div>
+<h3>2. What worries you?</h3>
+<div class="opts" id="q-eg"></div>
+<label class="ask-own" for="q-text">Change it to your words<textarea id="q-text" rows="3" maxlength="400"></textarea></label>
+<h3>3. When do you have to decide?</h3>
+<div class="opts" id="q-when"><button type="button" data-say="I need to decide this week." aria-pressed="false">This week</button><button type="button" data-say="I need to decide this month." aria-pressed="true">This month</button><button type="button" data-say="No rush." aria-pressed="false">No rush</button></div>
 </div>
+<div class="result" style="--c:var(--ink)">
+<p class="k">Your message</p>
+<p class="msg" id="q-out" aria-live="polite"></p>
+<div class="jump"><a class="btn" id="q-wa" href="https://wa.me/61469313323" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn btn--paper" id="q-mail" href="mailto:raj@synarka.pro">Send by email</a></div>
+<p class="tiny">This page sends nothing by itself. Leave secrets out for now. Ask for a mutual NDA and Raj will sign one.</p>
+</div>
+</div>
+</div></section>
 
-<footer><div class="wrap">
-  <div>SYNARKA INTELLIGENCE &middot; ABN 83 988 690 362 &middot; SYDNEY &middot; BUILT IN AUSTRALIA</div>
-  <div>INSIGHT, NEVER PREDICTION &middot; RESEARCH &amp; EDUCATIONAL ONLY &middot; NOT FINANCIAL ADVICE</div>
+<section class="sec" id="back"><div class="wrap">
+<h2>What comes back</h2>
+<p class="lede">A written reply within two business days. Then your answer on one page:</p>
+<div class="boxes">
+<div class="box"><h3>The answer</h3><p>In plain words, first line, no waffle. With how sure we are, out of 100.</p></div>
+<div class="box"><h3>The proof</h3><p>Every source we used, so you can check us.</p></div>
+<div class="box"><h3>The gaps</h3><p>What we could not see, and what to ask your supplier next.</p></div>
+</div>
+<div class="jump"><a class="btn btn--paper" href="index.html#sample">See a sample answer</a><a class="btn btn--paper" href="services.html">See prices after the free one</a></div>
+<p class="note">You deal with Raj, in Sydney, every time. If you don’t need us, he will say so.</p>
+</div></section>
+
+<section class="sec" id="try"><div class="wrap">
+<div class="shelf-in try t-green"><div class="tool"><h3>Not ready to ask? Try this first.</h3><p class="grey">Pick a town. See when a satellite next passes over it.</p><div class="fields"><label for="s-place" class="wide">Nearest town<select id="s-place"><option value="">My own spot</option><option value="-35.02,117.88">Albany, WA</option><option value="-23.7,133.88">Alice Springs, NT</option><option value="-17.96,122.24">Broome, WA</option><option value="-28.58,148.23">Dirranbandi, Qld</option><option value="-32.25,148.6">Dubbo, NSW</option><option value="-23.52,148.16">Emerald, Qld</option><option value="-28.77,114.62">Geraldton, WA</option><option value="-34.29,146.05">Griffith, NSW</option><option value="-30.75,121.47">Kalgoorlie, WA</option><option value="-14.47,132.27">Katherine, NT</option><option value="-15.77,128.74">Kununurra, WA</option><option value="-23.44,144.25" selected>Longreach, Qld</option><option value="-21.14,149.19">Mackay, Qld</option><option value="-34.19,142.16">Mildura, Vic</option><option value="-29.46,149.85">Moree, NSW</option><option value="-37.83,140.78">Mount Gambier, SA</option><option value="-20.73,139.49">Mount Isa, Qld</option><option value="-20.31,118.6">Port Hedland, WA</option><option value="-34.73,135.86">Port Lincoln, SA</option><option value="-40.84,145.12">Smithton, Tas</option><option value="-42.15,145.33">Strahan, Tas</option><option value="-19.26,146.82">Townsville, Qld</option><option value="-35.12,147.37">Wagga Wagga, NSW</option><option value="-33.03,137.58">Whyalla, SA</option></select></label><label for="s-lat">Latitude<input id="s-lat" value="-23.44" inputmode="decimal" ></label><label for="s-lon">Longitude<input id="s-lon" value="144.25" inputmode="decimal" ></label></div><div class="out" aria-live="polite"><p class="k">Landsat next flies over</p><p class="big" id="s-big"></p><p id="s-say"></p><ul id="s-list" class="plain"></ul><a id="s-link" target="_blank" rel="noopener" hidden></a></div></div>
+<div class="src-list"><h3>Why this matters</h3><p>Landsat photographs the same ground every eight days, and the archive goes back decades. That is how we see what changed on a site without visiting it.</p><p>A pass is not a promise. Cloud can hide the ground, and a black picture means NASA has none for that day.</p><a class="btn btn--paper" href="library.html">See all five free tools</a></div></div>
+</div></section>
+
+<section class="sec sec--ink sec--orbit" id="talk"><div class="wrap talk">
+<div><h2>Talk to Raj</h2><p>Three lines is enough. You get a written reply within two business days.</p></div>
+<div><p class="num"><a href="https://wa.me/61469313323">0469 313 323</a></p><p class="how">WhatsApp or text</p><p><a href="mailto:raj@synarka.pro">raj@synarka.pro</a></p></div>
+</div></section>
+</main>
+
+<footer class="foot" id="library"><div class="wrap">
+<nav aria-label="Library and more">
+<b>The Library</b>
+<a href="library.html#logbook">The Logbook</a>
+<a href="library.html#research">Research</a>
+<a href="library.html#archive">Archive</a>
+<a href="start.html">Start here</a>
+<a href="about.html">About us</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="cookies.html">Cookies</a>
+</nav>
+<p>General research and information only. Not financial, legal or investment advice. synARKa is not an AFS licensee. Artigellence Augmentation Aggregator, ABN 83 988 690 362, Sydney.</p>
+<p>Star positions and lines: d3-celestial by Olaf Frohn. Satellite dates and paths: worked out from Landsat’s published orbit. Pictures: Landsat (NASA and USGS), through NASA Worldview.</p>
 </div></footer>
 
-<script>
-(function(){try{
-  var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  /* star field */
-  if(!rm){var sf=document.getElementById('stars');for(var i=0;i<34;i++){var s=document.createElement('i');
-    s.style.left=(Math.random()*100)+'%';s.style.top=(Math.random()*100)+'%';
-    s.style.animationDelay=(Math.random()*4)+'s';s.style.animationDuration=(3+Math.random()*3)+'s';sf.appendChild(s);}}
-  /* scroll reveals */
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
-  document.querySelectorAll('.truth,.sect').forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el);});
-  /* count-up */
-  var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);
-    var el=e.target,t=parseFloat(el.dataset.count),d=parseInt(el.dataset.dec||0),
-        pre=el.dataset.prefix||'',suf=el.dataset.suffix||'',st=performance.now();
-    if(rm){el.textContent=pre+t.toFixed(d)+suf;return;}
-    (function tick(n){var p=Math.min((n-st)/1200,1);var v=t*(1-Math.pow(1-p,3));
-      el.textContent=pre+v.toFixed(d)+suf;if(p<1)requestAnimationFrame(tick);})(st);
-  });},{threshold:.4});
-  document.querySelectorAll('[data-count]').forEach(function(el){co.observe(el);});
-}catch(e){}})();
-</script>
-</body></html>
+<script src="assets/start.js"></script>
+<script src="assets/pass.js"></script>
+</body>
+</html>
